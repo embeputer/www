@@ -7,7 +7,7 @@ If you need to contact me, I have a few options you can use.
 
 ### OpenPGP and Email
 
-as of 22 november 2026, openpgp is a bit of a WIP for me. if you need privacy, i reccomend telegram, or xchat, email at your own risk
+as of 22 november 2026, openpgp is a bit of a WIP for me (mostly because i cba to setup pgp on my mac and i eradicated all of my data from my old laptop). if you need privacy, i reccomend telegram, or xchat, email at your own risk
 
 It is best practice to encrypt all emails using OpenPGP. This ensures only the sender and recipient have access to the contents of the encrypted email.
 

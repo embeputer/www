@@ -2,7 +2,21 @@
 
 i make some cool things, here they are:
 
-- [<i class="fa-solid fa-globe"></i> outcast](https://outcast.gay) | a website for outcasts (how did zed autocorrect get this right?), but aside from that, its your highway for the things that are hidden on the web. currently planning to have wiki, chat and file support. some people might call it an activist's narnia. (i promise this wont die so soon)
+my work at natural:
+- [<i class="fa-solid fa-robot"></i> canopy](https://example.com) | autonomy for robots
+- [<i class="fa-solid fa-robot"></i> ntrl-racing](https://github.com/ntrlhq/ntrl-racing) | racing autonomous robots, and testing how they can be trained by machines
+
+my work on collie:
+- [<i class="fa-solid fa-computer"></i> canopy](https://github.com/collielinux/collie) | fun, modern and puppypilled linux by ember
+
+my work on brian:
+- [<i class="fa-solid fa-robot"></i> brian](https://github.com/embeputer/brian) | the agent made for you. with revolutionized memory and context capabilities, it is the one for them all
+
+my work at punch and the rnfl team:
+- [<i class="fa-solid fa-robot"></i> ryanair no fly list](https://punch.rnfl.net) | a customizable agent that lives in discord
+
+my work at neuron:
+- [<i class="fa-solid fa-globe"></i> outcast](https://outcast.gay) | it is simply a beautifully minimalist website that preserves human culture and allows creators to own their creations on the internet. your blogs, your art, your photos, your music, shared, yet also not shared
 
 ## Projects that kicked the bucket
 
